@@ -1,0 +1,28 @@
+[
+  {
+    "podcastName": "flow",
+    "episode": "CBUM - Flow #319",
+    "videoId":"pQSuQmUfS30",
+    "categories": ["saúde", "esporte","bodybuilder"]
+  },
+  {
+    "podcastName": "flow",
+    "episode": "RUBENS BARRICHELLO - Flow #339",
+    "videoId":"4KDGTdiOV4I",
+    "categories": ["esporte", "corrida"]
+  },
+
+   {
+    "podcastName": "charla",
+    "episode": "CHARLA #309 - Filipe Luis [Lateral do Flamengo]",
+    "videoId":"YAUTfUsuV-I",
+    "categories": ["esporte", "football"]
+  },
+
+  {
+    "podcastName": "inteligencia_Ltda",
+    "episode": "WENDEL BEZERRA - Inteligência Ltda. Podcast #149",
+    "videoId":"R3O6vbJD6Bo",
+    "categories": ["dublagem", "humor"]
+  }
+]
